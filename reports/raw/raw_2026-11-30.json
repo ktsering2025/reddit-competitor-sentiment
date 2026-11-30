@@ -1,0 +1,533 @@
+{
+  "scrape_timestamp": "2026-11-30T09:28:34.810366+00:00",
+  "processing_timestamp": "2026-11-30T09:28:34.810383+00:00",
+  "date_range": {
+    "start": "2026-11-23T00:00:00+00:00",
+    "end": "2026-11-29T23:59:59.999999+00:00"
+  },
+  "total_posts": 20,
+  "data_sources": {
+    "HelloFresh": [
+      "https://www.reddit.com/search/?q=hellofresh&type=posts&t=week",
+      "https://www.reddit.com/search/?q=hello+fresh&type=posts&t=week",
+      "https://www.reddit.com/r/hellofresh/search/?type=posts&t=week&restrict_sr=1",
+      "https://www.reddit.com/r/mealkits/search/?q=hellofresh&type=posts&t=week&restrict_sr=1"
+    ],
+    "Factor75": [
+      "https://www.reddit.com/search/?q=factor75&type=posts&t=week",
+      "https://www.reddit.com/search/?q=factor+75&type=posts&t=week",
+      "https://www.reddit.com/search/?q=factor+meals&type=posts&t=week",
+      "https://www.reddit.com/r/ReadyMeals/search/?q=factor&type=posts&t=week&restrict_sr=1",
+      "https://www.reddit.com/r/mealkits/search/?q=factor&type=posts&t=week&restrict_sr=1"
+    ],
+    "Home Chef": [
+      "https://www.reddit.com/search/?q=home+chef&type=posts&t=week",
+      "https://www.reddit.com/r/mealkits/search/?q=home+chef&type=posts&t=week&restrict_sr=1"
+    ],
+    "Blue Apron": [
+      "https://www.reddit.com/search/?q=blue+apron&type=posts&t=week",
+      "https://www.reddit.com/r/blueapron/search/?type=posts&t=week&restrict_sr=1",
+      "https://www.reddit.com/r/mealkits/search/?q=blue+apron&type=posts&t=week&restrict_sr=1"
+    ],
+    "Marley Spoon": [
+      "https://www.reddit.com/search/?q=marley+spoon&type=posts&t=week",
+      "https://www.reddit.com/r/mealkits/search/?q=marley+spoon&type=posts&t=week&restrict_sr=1"
+    ],
+    "Hungryroot": [
+      "https://www.reddit.com/search/?q=hungryroot&type=posts&t=week",
+      "https://www.reddit.com/r/hungryroot/search/?type=posts&t=week&restrict_sr=1",
+      "https://www.reddit.com/r/mealkits/search/?q=hungryroot&type=posts&t=week&restrict_sr=1"
+    ],
+    "EveryPlate": [
+      "https://www.reddit.com/search/?q=everyplate&type=posts&t=week",
+      "https://www.reddit.com/search/?q=every+plate&type=posts&t=week",
+      "https://www.reddit.com/search/?q=Every+Plate+food&type=all&t=week",
+      "https://www.reddit.com/search/?q=Every+Plate+Food+Brand&type=all&t=week",
+      "https://www.reddit.com/r/mealkits/search/?q=everyplate&type=posts&t=week&restrict_sr=1"
+    ],
+    "Green Chef": [
+      "https://www.reddit.com/search/?q=green+chef&type=posts&t=week",
+      "https://www.reddit.com/search/?q=greenchef&type=posts&t=week",
+      "https://www.reddit.com/search/?q=Green+Chef+mealkit+brand&type=all&t=week",
+      "https://www.reddit.com/r/mealkits/search/?q=green+chef&type=posts&t=week&restrict_sr=1"
+    ]
+  },
+  "filter_stats": {
+    "HelloFresh": {
+      "pre": 43,
+      "post": 12,
+      "removed": 31
+    },
+    "Factor75": {
+      "pre": 167,
+      "post": 0,
+      "removed": 167
+    },
+    "Home Chef": {
+      "pre": 6,
+      "post": 0,
+      "removed": 6
+    },
+    "Blue Apron": {
+      "pre": 10,
+      "post": 7,
+      "removed": 3
+    },
+    "Marley Spoon": {
+      "pre": 1,
+      "post": 0,
+      "removed": 1
+    },
+    "Hungryroot": {
+      "pre": 5,
+      "post": 4,
+      "removed": 1
+    },
+    "EveryPlate": {
+      "pre": 3,
+      "post": 0,
+      "removed": 3
+    },
+    "Green Chef": {
+      "pre": 3,
+      "post": 1,
+      "removed": 2
+    }
+  },
+  "posts": [
+    {
+      "title": "Hellofresh does not know what lengthways means",
+      "selftext": "The beans in the photo on the recipe card are cut widthways. My bean is sliced lengthways.\n\nThank you for your time.",
+      "score": 5,
+      "num_comments": 5,
+      "subreddit": "hellofresh",
+      "url": "https://reddit.com/r/hellofresh/comments/1y6c5ud/hellofresh_does_not_know_what_lengthways_means/",
+      "created_utc": 1795728186.0,
+      "competitors_mentioned": [
+        "HelloFresh"
+      ],
+      "author": "Rich6-0-6",
+      "upvote_ratio": 0.86,
+      "is_self": false,
+      "source_brand": "HelloFresh",
+      "source_url": "https://www.reddit.com/search/?q=hellofresh&type=posts&t=week",
+      "primary_brand": "HelloFresh",
+      "sentiment": "neutral",
+      "confidence": 0.85,
+      "reasoning": "VADER: 0.10, TextBlob: 0.00"
+    },
+    {
+      "title": "HelloFresh in Poland",
+      "selftext": "Hey!   \n  \nDoes anyone know why there are headquarters of HelloFresh in Poland, but they do not offer the service? \n\nI adore it, I like to cook but on busy days it removes the thinking and planning.   \nCurrently in Austria, next year I move to Poland I greatly regret they do not sell there! \n\nOnly pre-made food boxes from some different companies.",
+      "score": 2,
+      "num_comments": 4,
+      "subreddit": "hellofresh",
+      "url": "https://reddit.com/r/hellofresh/comments/1y600eo/hellofresh_in_poland/",
+      "created_utc": 1795696077.0,
+      "competitors_mentioned": [
+        "HelloFresh"
+      ],
+      "author": "Look_Weird",
+      "upvote_ratio": 0.75,
+      "is_self": true,
+      "source_brand": "HelloFresh",
+      "source_url": "https://www.reddit.com/search/?q=hellofresh&type=posts&t=week",
+      "primary_brand": "HelloFresh",
+      "sentiment": "neutral",
+      "confidence": 0.85,
+      "reasoning": "VADER: 0.68, TextBlob: 0.18"
+    },
+    {
+      "title": "I really like the meals. But the late deliveries, melted ice packs, spoiled food, and no way to get a credit card refund -- not so much. Tell me why I should continue being a customer.",
+      "selftext": "I have really wanted to like HelloFresh. We've had 11 meal deliveries. Nine of the meals were great. But, two arrived with melted ice packs, meaning the food wasn't safe to eat.\n\nBackground: My third meal box arrived a day late with melted ice and I got an online credit. Okay, fine.\n\nI was an optimist again after a few weeks without late deliveries.\n\nToday, the dreaded melted ice packs struck again. The package was picked up in at HelloFresh's facility at 12 a.m. on Monday and the website said it would be delivered Tuesday afternoon. It was not. The box came late Wednesday afternoon. Completely melted ice. Again. Ugh.\n\nI called customer service and got a partial refund (for the protein) and a 15% off offer on four meals within the next six weeks.\n\nBut, what really burns me up is that I spent $84 for three meals for this week. I don't have that money anymore to buy replacement ingredients for three dinners for me and my husband.\n\nI signed up for HelloFresh to take care of my meal planning/shopping so I could take care of my husband after his hip replacement surgery.\n\nTell me why I should continue ordering from this company.\n\nETA: Yes, I asked for a refund on my credit card. They refused. I also used a thermometer gun to check the food temps. They were over the safe food limit both times.",
+      "score": 0,
+      "num_comments": 12,
+      "subreddit": "hellofresh",
+      "url": "https://reddit.com/r/hellofresh/comments/1y5nxdl/i_really_like_the_meals_but_the_late_deliveries/",
+      "created_utc": 1795654826.0,
+      "competitors_mentioned": [
+        "HelloFresh"
+      ],
+      "author": "nthg_nn_nwhr",
+      "upvote_ratio": 0.4,
+      "is_self": true,
+      "source_brand": "HelloFresh",
+      "source_url": "https://www.reddit.com/search/?q=hellofresh&type=posts&t=week",
+      "primary_brand": "HelloFresh",
+      "sentiment": "negative",
+      "confidence": 0.9,
+      "reasoning": "VADER: 0.98, TextBlob: 0.11"
+    },
+    {
+      "title": "Pesto allergy",
+      "selftext": "Has anyone had any issues with the basil pesto and nut allergies in the last couple months? \n\nI ordered a box on October 1st and got the Bocconcini, Tomato and Basil Pesto Flatbreads. \n\nIt was not supposed to contain nuts, but I had a pretty severe allergic reaction. Has this been an issue for anyone else? HelloFresh has been very vague in their answers and dares tell me that there are Peanut/Tree nut free meals AFTER I told them about my reaction. \n\nThe link is the recipe in question. ",
+      "score": 5,
+      "num_comments": 27,
+      "subreddit": "hellofresh",
+      "url": "https://reddit.com/r/hellofresh/comments/1y5e5rx/pesto_allergy/",
+      "created_utc": 1795629669.0,
+      "competitors_mentioned": [
+        "HelloFresh"
+      ],
+      "author": "I_L0VE_NATURE_VI",
+      "upvote_ratio": 0.86,
+      "is_self": false,
+      "source_brand": "HelloFresh",
+      "source_url": "https://www.reddit.com/search/?q=hellofresh&type=posts&t=week",
+      "primary_brand": "HelloFresh",
+      "sentiment": "negative",
+      "confidence": 0.9,
+      "reasoning": "VADER: 0.30, TextBlob: 0.00"
+    },
+    {
+      "title": "Cancelled today after 185 boxes",
+      "selftext": "I\u2019ve been a HF customer for years. For the most part, customer service has been helpful with ingredient issues, etc. in the past. My box was supposed to arrive Saturday, 11/21 but evidently was lost. HF took it upon themselves to send me another box (without consent) that arrived today, 11/24. This delay does not work for me as I will be out of town for the holidays until next week (leaving tomorrow). Customer service would only give me a $20 credit for the box being late because the contents of the box were fine. I reiterated that the state of the contents of the box were irrelevant, the issue was that I would not be home to use it. They continued to argue with me, saying \u201ccan you not put it in your refrigerator until you come back?\u201d I said \u201cYES, I SUPPOSE I CAN BUT IT IS NOT GOING BE FRESH 7 DAYS AFTER DELIVERY, WHICH NOT TO MENTION, YOUR PACKAGING STATES \u2018SHOULD BE USED WITHIN 7 DAYS OF RECEIPT\u2019\u201d. I was so angry when they asked if there was anything else they could help me with, I responded, \u201cYes actually, you can cancel my subscription because this is ridiculous.\u201d ",
+      "score": 32,
+      "num_comments": 14,
+      "subreddit": "hellofresh",
+      "url": "https://reddit.com/r/hellofresh/comments/1y4yit5/cancelled_today_after_185_boxes/",
+      "created_utc": 1795581978.0,
+      "competitors_mentioned": [
+        "HelloFresh"
+      ],
+      "author": "HighstrungRealist",
+      "upvote_ratio": 0.83,
+      "is_self": true,
+      "source_brand": "HelloFresh",
+      "source_url": "https://www.reddit.com/search/?q=hellofresh&type=posts&t=week",
+      "primary_brand": "HelloFresh",
+      "sentiment": "negative",
+      "confidence": 0.85,
+      "reasoning": "High-confidence complaint keyword detected: \"angry\""
+    },
+    {
+      "title": "What is HelloFresh\u2019s obsession with Scallions?",
+      "selftext": "",
+      "score": 120,
+      "num_comments": 45,
+      "subreddit": "hellofresh",
+      "url": "https://reddit.com/r/hellofresh/comments/1y4vqs4/what_is_hellofreshs_obsession_with_scallions/",
+      "created_utc": 1795573190.0,
+      "competitors_mentioned": [
+        "HelloFresh"
+      ],
+      "author": "ultranec123",
+      "upvote_ratio": 0.98,
+      "is_self": true,
+      "source_brand": "HelloFresh",
+      "source_url": "https://www.reddit.com/search/?q=hellofresh&type=posts&t=week",
+      "primary_brand": "HelloFresh",
+      "sentiment": "neutral",
+      "confidence": 0.85,
+      "reasoning": "VADER: -0.34, TextBlob: 0.00"
+    },
+    {
+      "title": "Ultimate Thanksgiving, NOPE no food horrible service",
+      "selftext": "Well after switching to Hellofresh from Blue Apron what a mess. Been a member for a few months, once a month no box shows up. \n\nYesterday, 3 meals plus the Ultimate Thanksgiving was supposed to show up, we got 1 turkey nothing else. On the chat with them and a phone call yesterday. I was told another box would show up today, repeatedly asked are they sure, yes. Was also told I would receive a credit. \n\nToday no box, replacement was shipped today. No idea why I was told it would show up today, no idea where the original box is, no tracking for that box. 5 calls today, multiple requests to speak to a supervisor (apparently they don't have them as they would not transfer me to one). Told again the box should (?) show up tomorrow by 5 PM. I clearly stated that I don't trust them, and what do I do if it doesn't show up. Also no idea what is in that box, is it the rest of Thanksgiving, my other meals or both.  Finally was offered a credit for everything I ordered, nothing else. \n\nNow I have to figure out a menu, scramble to the grocery store tomorrow, no way I can wait to see if and what shows up. ",
+      "score": 0,
+      "num_comments": 26,
+      "subreddit": "hellofresh",
+      "url": "https://reddit.com/r/hellofresh/comments/1y4qvkb/ultimate_thanksgiving_nope_no_food_horrible/",
+      "created_utc": 1795559425.0,
+      "competitors_mentioned": [
+        "HelloFresh",
+        "Blue Apron"
+      ],
+      "author": "orlickg",
+      "upvote_ratio": 0.22,
+      "is_self": true,
+      "source_brand": "HelloFresh",
+      "source_url": "https://www.reddit.com/search/?q=hellofresh&type=posts&t=week",
+      "primary_brand": "HelloFresh",
+      "sentiment": "negative",
+      "confidence": 0.9,
+      "reasoning": "VADER: -0.42, TextBlob: -0.04"
+    },
+    {
+      "title": "HelloFresh has hundreds of options now...I wonder how?",
+      "selftext": "",
+      "score": 0,
+      "num_comments": 5,
+      "subreddit": "hellofresh",
+      "url": "https://reddit.com/r/hellofresh/comments/1y3lcbu/hellofresh_has_hundreds_of_options_nowi_wonder_how/",
+      "created_utc": 1795448047.0,
+      "competitors_mentioned": [
+        "HelloFresh"
+      ],
+      "author": "billie2899",
+      "upvote_ratio": 0.4,
+      "is_self": false,
+      "source_brand": "HelloFresh",
+      "source_url": "https://www.reddit.com/search/?q=hellofresh&type=posts&t=week",
+      "primary_brand": "HelloFresh",
+      "sentiment": "neutral",
+      "confidence": 0.85,
+      "reasoning": "VADER: 0.00, TextBlob: 0.00"
+    },
+    {
+      "title": "Has anyone actually been able to get the Staub Baking dish?",
+      "selftext": "My third box was Nov 1st, I was supposed to get my promo code in my email by Nov 14. I\u2019ve reached out to HF now a total of 6 times. Each time the agent says they will send an email with the promo information within 3 business days. Nothing. Yesterday, I reached out again and the agent said they\u2019d send me an email within the next 2-3 hours. I\u2019ve heard absolutely NOTHING. Not in regular inbox, not in spam. I\u2019ve skipped the last two boxes until I hear from them because this poor customer support is wack.   ",
+      "score": 2,
+      "num_comments": 2,
+      "subreddit": "hellofresh",
+      "url": "https://reddit.com/r/hellofresh/comments/1y8o5qo/has_anyone_actually_been_able_to_get_the_staub/",
+      "created_utc": 1795982985.0,
+      "competitors_mentioned": [
+        "HelloFresh"
+      ],
+      "author": "gravybo",
+      "upvote_ratio": 1.0,
+      "is_self": true,
+      "source_brand": "HelloFresh",
+      "source_url": "https://www.reddit.com/r/hellofresh/search/?type=posts&t=week&restrict_sr=1",
+      "primary_brand": "HelloFresh",
+      "sentiment": "neutral",
+      "confidence": 0.85,
+      "reasoning": "VADER: 0.07, TextBlob: 0.03"
+    },
+    {
+      "title": "The \"Ingredients to Avoid\" filter for choosing the menu is not working with respect to Tree Nuts",
+      "selftext": "I have a serious tree nut allergy, so I always use that filter. I've never had a problem until today. I turned on the filter today and it still showed me the Romesco-Smothered Sea Bass, which lists tree nuts in it's allergens (sliced almonds). I contacted HF support via their chat bot, and was just told to read the allergens carefully myself. I told them I consider it a Sev1 defect on their website and I expect a quick fix. ",
+      "score": 7,
+      "num_comments": 3,
+      "subreddit": "hellofresh",
+      "url": "https://reddit.com/r/hellofresh/comments/1y79128/the_ingredients_to_avoid_filter_for_choosing_the/",
+      "created_utc": 1795827371.0,
+      "competitors_mentioned": [
+        "HelloFresh"
+      ],
+      "author": "FatCatTux",
+      "upvote_ratio": 1.0,
+      "is_self": true,
+      "source_brand": "HelloFresh",
+      "source_url": "https://www.reddit.com/r/hellofresh/search/?type=posts&t=week&restrict_sr=1",
+      "primary_brand": "HelloFresh",
+      "sentiment": "negative",
+      "confidence": 0.9,
+      "reasoning": "VADER: -0.68, TextBlob: -0.06"
+    },
+    {
+      "title": "I know HF gives free samples but\u2026",
+      "selftext": "It seems this week I got 5 bags of ingredients, 4 recipe cards and 4 proteins. Although the cards and proteins do in fact match what I was expecting to get. ",
+      "score": 1,
+      "num_comments": 11,
+      "subreddit": "hellofresh",
+      "url": "https://reddit.com/r/hellofresh/comments/1y3mw7p/i_know_hf_gives_free_samples_but/",
+      "created_utc": 1795451672.0,
+      "competitors_mentioned": [
+        "HelloFresh"
+      ],
+      "author": "cHorse1981",
+      "upvote_ratio": 0.56,
+      "is_self": true,
+      "source_brand": "HelloFresh",
+      "source_url": "https://www.reddit.com/r/hellofresh/search/?type=posts&t=week&restrict_sr=1",
+      "primary_brand": "HelloFresh",
+      "sentiment": "positive",
+      "confidence": 0.91,
+      "reasoning": "VADER: 0.51, TextBlob: 0.40"
+    },
+    {
+      "title": "DC Recommendations",
+      "selftext": "For those of you in DC (or have been in DC), what weekly meal delivery service are you using that you\u2019re enjoying? I\u2019ve searched posts but haven\u2019t seen anything DC specific. \n\nI have tried Hungryroot for 3 weeks now, and while I really like the service, my box always gets delivered at midnight. I\u2019ve changed the delivery day each week thinking perhaps the day of the week was the problem, but after the 3rd time, I think delivering at midnight is just how they operate. I suspect it\u2019s a DC thing because other people I know using Hungryroot aren\u2019t having the same experience. \n\nSo, what meal delivery service are you using that you\u2019re mostly happy with, and doesn\u2019t get delivered at midnight? Lol\n\nBonus points if the service can accommodate breakfast & lunches as well. \n\nThanks in advance! ",
+      "score": 1,
+      "num_comments": 3,
+      "subreddit": "mealkits",
+      "url": "https://reddit.com/r/mealkits/comments/1y8l36h/dc_recommendations/",
+      "created_utc": 1795975448.0,
+      "competitors_mentioned": [
+        "Hungryroot"
+      ],
+      "author": "lizizmzmz",
+      "upvote_ratio": 1.0,
+      "is_self": true,
+      "source_brand": "HelloFresh",
+      "source_url": "https://www.reddit.com/r/mealkits/search/?q=hellofresh&type=posts&t=week&restrict_sr=1",
+      "primary_brand": "Hungryroot",
+      "sentiment": "neutral",
+      "confidence": 0.85,
+      "reasoning": "VADER: 0.97, TextBlob: 0.27"
+    },
+    {
+      "title": "Thanksgiving meal",
+      "selftext": "I had Blue Apron from 2020 until it collapsed a few months ago. I\u2019ve had their Thanksgiving box every year Since 2020. I did experience terrible orders like almost everyone else and cancelled about 5 months ago. I risked it this Thanksgiving and bought their full meal: turkey, gravy, stuffing, Brussels, mashed potatoes, apple pie, and cranberry sauce. We had it scheduled for Monday delivery so that we had time to go buy our own supplies in case everything was messed up. It arrived on time, and all ingredients were in the box. The only mess up was that a few recipe cards were missing. The food was excellent; it was like the old Blue Apron. I\u2019m not sure if we can trust it moving forward, but this time, it was great. ",
+      "score": 36,
+      "num_comments": 5,
+      "subreddit": "blueapron",
+      "url": "https://reddit.com/r/blueapron/comments/1y6d3ix/thanksgiving_meal/",
+      "created_utc": 1795730970.0,
+      "competitors_mentioned": [
+        "Blue Apron"
+      ],
+      "author": "soopy99",
+      "upvote_ratio": 0.96,
+      "is_self": true,
+      "source_brand": "Blue Apron",
+      "source_url": "https://www.reddit.com/search/?q=blue+apron&type=posts&t=week",
+      "primary_brand": "Blue Apron",
+      "sentiment": "negative",
+      "confidence": 0.9,
+      "reasoning": "VADER: 0.68, TextBlob: 0.06"
+    },
+    {
+      "title": "Blue Apron might ruin my Thanksgiving",
+      "selftext": "Box is supposed to arrive within the next hour and 40 minutes. Tracking says delayed in transit...so no idea where it actually is at....pissed at them and myself for believing they would not screw me on Thanksgiving \ud83d\ude11 guess I will have to see what the ransacked grocery store near me still has in stock.....",
+      "score": 7,
+      "num_comments": 6,
+      "subreddit": "blueapron",
+      "url": "https://reddit.com/r/blueapron/comments/1y4s1tl/blue_apron_might_ruin_my_thanksgiving/",
+      "created_utc": 1795562560.0,
+      "competitors_mentioned": [
+        "Blue Apron"
+      ],
+      "author": "No-Injury-660",
+      "upvote_ratio": 0.77,
+      "is_self": true,
+      "source_brand": "Blue Apron",
+      "source_url": "https://www.reddit.com/search/?q=blue+apron&type=posts&t=week",
+      "primary_brand": "Blue Apron",
+      "sentiment": "neutral",
+      "confidence": 0.21,
+      "reasoning": "VADER: -0.77, TextBlob: 0.03"
+    },
+    {
+      "title": "Considering ordering from Blue Apron after long pause",
+      "selftext": "For the most part, I loved their meals but paused because they were more work than I was willing to invest and their produce was subpar. Shortly after I paused, it appears that they really took a nosedive. I was hoping that they got their act together but from what I\u2019ve read, it doesn\u2019t appear to be the case. I would love to hear where they are falling short. Thank you!",
+      "score": 5,
+      "num_comments": 18,
+      "subreddit": "blueapron",
+      "url": "https://reddit.com/r/blueapron/comments/1y4rv5s/considering_ordering_from_blue_apron_after_long/",
+      "created_utc": 1795562040.0,
+      "competitors_mentioned": [
+        "Blue Apron"
+      ],
+      "author": "WA_Debbie",
+      "upvote_ratio": 0.69,
+      "is_self": true,
+      "source_brand": "Blue Apron",
+      "source_url": "https://www.reddit.com/search/?q=blue+apron&type=posts&t=week",
+      "primary_brand": "Blue Apron",
+      "sentiment": "neutral",
+      "confidence": 0.85,
+      "reasoning": "VADER: 0.94, TextBlob: 0.26"
+    },
+    {
+      "title": "First order in 3 months",
+      "selftext": "I decided to order again because they gave me a ridiculous discount. I also missed the Blue Apron meals. I\u2019ve been using Green Chef and the meals just don\u2019t hit the way Blue Apron\u2019s did. Don\u2019t get me wrong: Green Chef has a lot of pluses like better quality fish and steak, but I find myself not enjoying their meals a lot of the time.\n\nI got my BA order yesterday, and I was pleasantly surprised to receive nearly everything with the exception of panko bread crumbs. It was weird sorting everything out but fine unless you ask my cats who were mystified by my sitting on the floor organizing my ingredients. ",
+      "score": 6,
+      "num_comments": 4,
+      "subreddit": "blueapron",
+      "url": "https://reddit.com/r/blueapron/comments/1y4pc2q/first_order_in_3_months/",
+      "created_utc": 1795555579.0,
+      "competitors_mentioned": [
+        "Blue Apron",
+        "Green Chef"
+      ],
+      "author": "Fluffy_Potential",
+      "upvote_ratio": 0.8,
+      "is_self": true,
+      "source_brand": "Blue Apron",
+      "source_url": "https://www.reddit.com/search/?q=blue+apron&type=posts&t=week",
+      "primary_brand": "Blue Apron",
+      "sentiment": "negative",
+      "confidence": 0.85,
+      "reasoning": "High-confidence complaint keyword detected: \"ridiculous\""
+    },
+    {
+      "title": "I\u2019ve had Hello Fresh for years, but..",
+      "selftext": "**I\u2019ve just switched to Hungryroot and it is very different. I\u2019ve only had one box delivered, was Not super impressed and I\u2019m thinking of canceling HR right away to go to a different meal delivery system. Do any of you have any advice? Should I stick with it and see if it works for me? Or just go back to what I know (Hello Fresh/ Blue Apron)??**",
+      "score": 8,
+      "num_comments": 15,
+      "subreddit": "hungryroot",
+      "url": "https://reddit.com/r/hungryroot/comments/1y4jfiw/ive_had_hello_fresh_for_years_but/",
+      "created_utc": 1795541726.0,
+      "competitors_mentioned": [
+        "HelloFresh",
+        "Blue Apron",
+        "Hungryroot"
+      ],
+      "author": "TurbulentAmphibian87",
+      "upvote_ratio": 0.9,
+      "is_self": true,
+      "source_brand": "Blue Apron",
+      "source_url": "https://www.reddit.com/search/?q=blue+apron&type=posts&t=week",
+      "primary_brand": "Hungryroot",
+      "sentiment": "negative",
+      "confidence": 0.9,
+      "reasoning": "VADER: -0.71, TextBlob: 0.16"
+    },
+    {
+      "title": "After 5 years, I\u2019m done with Blue Apron.",
+      "selftext": "I\u2019ve been a Blue Apron customer for over 5 years. To their credit, they\u2019ve generally been pretty good about customer service and refunds. I work in customer experience, so I appreciate when a company handles a problem well.\n\nBut at some point, good refunds can\u2019t make up for consistently getting the operations wrong. This week, we ordered a Thanksgiving meal with mac and cheese and mashed potatoes. Then Blue Apron emailed to say they\u2019d short us on two ingredients for the mac and cheese: less than the 4 teaspoons of cornstarch and less than the 1 cup of panko listed on the recipe card. Their solution was a $6 account credit.\n\nAt this point, I\u2019m fed up with having to pay attention to order updates every single week because something might be changed or missing, so I canceled.\n\nI\u2019m genuinely wondering: who the fuck is running this company? PE idiots? Just absolutely driving me insane that in 2026 these guys still haven\u2019t figured out how to run a professional business.",
+      "score": 22,
+      "num_comments": 41,
+      "subreddit": "blueapron",
+      "url": "https://reddit.com/r/blueapron/comments/1y36wg0/after_5_years_im_done_with_blue_apron/",
+      "created_utc": 1795401342.0,
+      "competitors_mentioned": [
+        "Blue Apron"
+      ],
+      "author": "uibrethen99",
+      "upvote_ratio": 0.87,
+      "is_self": false,
+      "source_brand": "Blue Apron",
+      "source_url": "https://www.reddit.com/search/?q=blue+apron&type=posts&t=week",
+      "primary_brand": "Blue Apron",
+      "sentiment": "negative",
+      "confidence": 0.9,
+      "reasoning": "VADER: -0.28, TextBlob: -0.03"
+    },
+    {
+      "title": "Website updates",
+      "selftext": "I am pescatarian, and one of the things I loved about Hungryroot was that when I scrolled through food and recipes, any that contain meats I don't eat, would be at the bottom. I didn't have to scroll through them.\n\nThey changed that recently, and now there's lots food I don't eat, that in many ways break my appetite to see, that I have to sift through. The algorithm still knows I don't eat those meats because the option is grayed a bit but why is it there in the first place? Why did they change it so those don't automatically fall to the bottom like out of stock items?\n\nHas anyone else experienced this? I've loved Hungryroot otherwise and have been using them for almost 6 years. But this is concerning. Feels like it's moving away from personalization and towards the \"make them look at everything whether they like it or not\" tactic of advertising, like when stores move all thier items around and/or march you thought a checkout lane full of products.\n\nEdit: spelling error ",
+      "score": 3,
+      "num_comments": 9,
+      "subreddit": "hungryroot",
+      "url": "https://reddit.com/r/hungryroot/comments/1y682bm/website_updates/",
+      "created_utc": 1795717287.0,
+      "competitors_mentioned": [
+        "Hungryroot"
+      ],
+      "author": "Hanako444",
+      "upvote_ratio": 1.0,
+      "is_self": true,
+      "source_brand": "Hungryroot",
+      "source_url": "https://www.reddit.com/search/?q=hungryroot&type=posts&t=week",
+      "primary_brand": "Hungryroot",
+      "sentiment": "neutral",
+      "confidence": 0.85,
+      "reasoning": "VADER: 0.96, TextBlob: 0.47"
+    },
+    {
+      "title": "I have Celiac and Hungryroot sent me a meal with gluten",
+      "selftext": "My meal option is tailored to a gluten free diet, of course. I noticed a frozen meal they included that I didn't remember being in my box this week, and saw that it didn't have a gluten free label on it. I used a gluten free scanner app to verify the ingredients and, lo and behold, it contains gluten.\n\nTheir chatbot redirected me to their automated complaint page, which didn't have an option for the issue. I've been disappointed with the small meals the past few weeks (one of which was literally just 5 meat/cheese roll ups that they counted as a meal), and was already considering canceling the subscription. I'll definitely be canceling now after this.",
+      "score": 1,
+      "num_comments": 1,
+      "subreddit": "hungryroot",
+      "url": "https://reddit.com/r/hungryroot/comments/1y44ijz/i_have_celiac_and_hungryroot_sent_me_a_meal_with/",
+      "created_utc": 1795496470.0,
+      "competitors_mentioned": [
+        "Hungryroot"
+      ],
+      "author": "mostly__void__",
+      "upvote_ratio": 0.67,
+      "is_self": true,
+      "source_brand": "Hungryroot",
+      "source_url": "https://www.reddit.com/search/?q=hungryroot&type=posts&t=week",
+      "primary_brand": "Hungryroot",
+      "sentiment": "negative",
+      "confidence": 0.9,
+      "reasoning": "VADER: 0.81, TextBlob: -0.06"
+    }
+  ],
+  "brand_counts": {
+    "HelloFresh": 12,
+    "Factor75": 0,
+    "Home Chef": 0,
+    "Blue Apron": 7,
+    "Marley Spoon": 0,
+    "Hungryroot": 4,
+    "EveryPlate": 0,
+    "Green Chef": 1
+  }
+}
