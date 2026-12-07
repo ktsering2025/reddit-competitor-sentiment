@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Step 2: ACTIONABLE Analysis - Brian's Competitor Intelligence</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin: 0; padding: 20px; background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); min-height: 100vh; }
+        .header { background: linear-gradient(135deg, #86efac 0%, #4ade80 100%); color: white; padding: 30px; border-radius: 12px; margin-bottom: 30px; text-align: center; box-shadow: 0 4px 12px rgba(74, 222, 128, 0.2); }
+        .section { background-color: white; margin: 20px 0; padding: 25px; border-radius: 12px; box-shadow: 0 2px 8px rgba(34, 197, 94, 0.1); border-top: 3px solid #22c55e; }
+        .post-card { border-left: 4px solid #22c55e; padding: 15px; margin: 15px 0; background-color: #f0fdf4; border-radius: 8px; }
+        .sentiment-positive { border-left-color: #22c55e; background-color: #f0fdf4; }
+        .sentiment-negative { border-left-color: #ef4444; background-color: #fef2f2; }
+        .sentiment-neutral { border-left-color: #64748b; background-color: #f8fafc; }
+        .metric { display: inline-block; background-color: #dcfce7; padding: 5px 10px; border-radius: 15px; margin: 5px; font-size: 12px; color: #166534; }
+        .footer { text-align: center; margin-top: 30px; padding: 20px; font-size: 12px; color: #64748b; }
+        a { color: #22c55e; text-decoration: none; font-weight: 500; }
+        a:hover { text-decoration: underline; }
+        .summary-stats { display: flex; justify-content: space-around; margin: 20px 0; }
+        .stat-box { text-align: center; padding: 15px; background-color: white; border-radius: 12px; box-shadow: 0 2px 6px rgba(34, 197, 94, 0.1); }
+        .data-files { background-color: #dcfce7; padding: 15px; border-radius: 8px; margin: 20px 0; border: 1px solid #86efac; }
+        .validation-box { background-color: #dcfce7; padding: 15px; border-radius: 8px; margin: 10px 0; border: 1px solid #86efac; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { padding: 10px; text-align: left; border-bottom: 1px solid #e5e7eb; }
+        th { background-color: #f0fdf4; font-weight: bold; color: #166534; }
+        .live-links { background-color: #dcfce7; padding: 15px; border-radius: 8px; margin: 15px 0; border: 1px solid #86efac; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Step 2: ACTIONABLE Analysis</h1>
+        <h2>Reddit Competitor Intelligence Deep Dive</h2>
+        <h3>Focus: HelloFresh & Factor75 (Revenue Drivers)</h3>
+        <p><strong>Analysis Period:</strong> 2026-11-30 to 2026-12-06</p>
+        <p><strong>Data Source:</strong> Weekly Reddit search (last 7 days)</p>
+    </div>
+    
+    <div class="section">
+        <h2>Executive Summary</h2>
+        <div class="summary-stats">
+            <div class="stat-box">
+                <h3>16</h3>
+                <p>Total Posts Analyzed</p>
+            </div>
+            <div class="stat-box">
+                <h3>2</h3>
+                <p>Revenue Driver Brands</p>
+            </div>
+            <div class="stat-box">
+                <h3>Weekly</h3>
+                <p>Data Refresh</p>
+            </div>
+        </div>
+        
+        <div class="validation-box">
+            <h4>[VALIDATION] Sync with Step 1</h4>
+            <p><strong>HelloFresh:</strong> 4 positive, 7 negative, 1 neutral = 12 posts (33.3% positive)</p>
+            <p><strong>Factor75:</strong> 0 positive, 4 negative, 0 neutral = 4 posts (0.0% positive)</p>
+        </div>
+    </div>
+    <div class="section">
+        <h2>HelloFresh Deep Dive</h2>
+        <p><strong>Total Posts:</strong> 12 | <strong>Engagement Ranking:</strong> Score + 3×Comments</p>
+        
+        <h3>Top 3 Positive Posts</h3>
+        <div class="post-card sentiment-positive">
+            <h4>#1: <a href="https://reddit.com/r/mealkits/comments/1yaj56q/food_subscriptions/" target="_blank">Food subscriptions</a></h4>
+            <p><strong>Engagement:</strong> 40 | <strong>Subreddit:</strong> r/mealkits</p>
+            <p><strong>Why This Matters:</strong> This post from r/mealkits discusses HelloFresh in the context of meal kit services.</p>
+            <p><strong>Post Content:</strong> What food subscriptions are you guys using (hello fresh/home chef etc)? What was your experience? I'm having a hard time making food. The goal here are 3 things: save costs on groceries, not throw away so many grocery items cause I didn't use them in time, and something quick I can do with a baby. </p>
+            <div>
+                <span class="metric">Score: 1</span>
+                <span class="metric">Comments: 13</span>
+                <span class="metric">Ratio: 0.67</span>
+            </div>
+        </div>
+        <div class="post-card sentiment-positive">
+            <h4>#2: <a href="https://reddit.com/r/hellofresh/comments/1ydy03v/first_week_back_to_hello_fresh/" target="_blank">First week back to hello fresh…</a></h4>
+            <p><strong>Engagement:</strong> 15 | <strong>Subreddit:</strong> r/hellofresh</p>
+            <p><strong>Why This Matters:</strong> This post from r/hellofresh discusses HelloFresh in the context of meal kit services.</p>
+            <p><strong>Post Content:</strong> Who let loose on my cucumber 😭</p>
+            <div>
+                <span class="metric">Score: 0</span>
+                <span class="metric">Comments: 5</span>
+                <span class="metric">Ratio: 0.50</span>
+            </div>
+        </div>
+        <div class="post-card sentiment-positive">
+            <h4>#3: <a href="https://reddit.com/r/hellofresh/comments/1yem03b/rewards_discounts/" target="_blank">Rewards + Discounts</a></h4>
+            <p><strong>Engagement:</strong> 9 | <strong>Subreddit:</strong> r/hellofresh</p>
+            <p><strong>Why This Matters:</strong> This post from r/hellofresh discusses HelloFresh in the context of meal kit services.</p>
+            <p><strong>Post Content:</strong> Today I learned that HelloFresh box rewards can't be stacked with existing box discounts.
+
+I use the healthcare worker discount (15% off and free shipping). This restriction wasn't shown when I redeemed my $60 reward, and once redeemed, rewards can't be undone. 11,000 points gone. 
+
+I chatted with customer service, and the rep was great! He issued me a $60 credit instead and removed the reward.
+
+Add-on rewards CAN be stacked with existing box discounts. That's how I'll be using my points from now on. </p>
+            <div>
+                <span class="metric">Score: 3</span>
+                <span class="metric">Comments: 2</span>
+                <span class="metric">Ratio: 1.00</span>
+            </div>
+        </div>
+        <h3>Top 3 Negative Posts</h3>
+        <div class="post-card sentiment-negative">
+            <h4>#1: <a href="https://reddit.com/r/hellofresh/comments/1yb71px/harry_potter_collab/" target="_blank">Harry Potter Collab</a></h4>
+            <p><strong>Engagement:</strong> 287 | <strong>Subreddit:</strong> r/hellofresh</p>
+            <p><strong>Why This Matters:</strong> This post from r/hellofresh expresses concerns about HelloFresh with customers considering cancellation.</p>
+            <p><strong>Post Content:</strong> I was very displeased and disappointed to get an email this morning announcing a collab with the new Harry Potter series on HBO. J.K. Rowling is extremely vocal and proud of her anti-trans beliefs, and very clear that she uses the money she makes to lobby and further her goals of diminishing trans rights. 
+
+I was given the following statement from the chatbot (as you can no longer email Hello Fresh customer service):
+
+>If your complaint is about the Harry Potter collaboration, here’s our position.
+
+>Our partnership is with Warner Bros. Global Consumer Products and HBO. It’s focused on themed m...</p>
+            <div>
+                <span class="metric">Score: 29</span>
+                <span class="metric">Comments: 86</span>
+                <span class="metric">Ratio: 0.56</span>
+            </div>
+        </div>
+        <div class="post-card sentiment-negative">
+            <h4>#2: <a href="https://reddit.com/r/hellofresh/comments/1yc65ta/psa_serious_hellofresh_security_concerns/" target="_blank">PSA: Serious HelloFresh security concerns</a></h4>
+            <p><strong>Engagement:</strong> 116 | <strong>Subreddit:</strong> r/hellofresh</p>
+            <p><strong>Why This Matters:</strong> This post from r/hellofresh expresses concerns about HelloFresh with customers considering cancellation.</p>
+            <p><strong>Post Content:</strong> I wanted to share my experience as a warning to both current and former HelloFresh customers.
+
+I canceled my subscription back in April, but today I received an email saying my subscription had been reactivated without my authorization.
+
+Luckily, I managed to log into my account before the hacker changed my password. While navigating the account settings, I literally watched my registered email address change to theirs. When I attempted to change my password, my current password was already invalid.
+
+They had also changed my shipping address to an unfamiliar address in another state and reacti...</p>
+            <div>
+                <span class="metric">Score: 89</span>
+                <span class="metric">Comments: 9</span>
+                <span class="metric">Ratio: 0.97</span>
+            </div>
+        </div>
+        <div class="post-card sentiment-negative">
+            <h4>#3: <a href="https://reddit.com/r/mealkits/comments/1yb1t31/closest_meal_kit_to_hello_fresh/" target="_blank">Closest meal kit to Hello Fresh?</a></h4>
+            <p><strong>Engagement:</strong> 59 | <strong>Subreddit:</strong> r/mealkits</p>
+            <p><strong>Why This Matters:</strong> This post from r/mealkits expresses concerns about HelloFresh with customers considering cancellation.</p>
+            <p><strong>Post Content:</strong> Hi all, I recently cancelled Hello Fresh due to the HP collab but I adored it, and I'm looking for the closest replacement possible. I haven't tried a competitor in over a decade and I have no idea what's good versus hype. 
+
+To be more specific, we really liked the variety, portions, and quality of the recipes. Not so much cost or specific dietary needs driving our decision (though cheaper is always better lol). Did try Factor a couple years ago and wasn't a fan. 
+
+Thanks in advance! </p>
+            <div>
+                <span class="metric">Score: 8</span>
+                <span class="metric">Comments: 17</span>
+                <span class="metric">Ratio: 0.75</span>
+            </div>
+        </div>
+        <h3>All Posts - Full View</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Brand</th>
+                    <th>Engagement</th>
+                    <th>Sentiment</th>
+                    <th>Subreddit</th>
+                    <th>Comments</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><a href="https://reddit.com/r/hellofresh/comments/1yb71px/harry_potter_collab/" target="_blank">Harry Potter Collab</a></td>
+                    <td>HelloFresh</td>
+                    <td>287</td>
+                    <td>Negative</td>
+                    <td>r/hellofresh</td>
+                    <td>86</td>
+                </tr>
+                <tr>
+                    <td><a href="https://reddit.com/r/hellofresh/comments/1yc65ta/psa_serious_hellofresh_security_concerns/" target="_blank">PSA: Serious HelloFresh security concerns</a></td>
+                    <td>HelloFresh</td>
+                    <td>116</td>
+                    <td>Negative</td>
+                    <td>r/hellofresh</td>
+                    <td>9</td>
+                </tr>
+                <tr>
+                    <td><a href="https://reddit.com/r/hellofresh/comments/1ya999i/per_delish_hello_fresh_is_bringing_harry_potter/" target="_blank">Per Delish: Hello Fresh is bringing Harry Potter t...</a></td>
+                    <td>HelloFresh</td>
+                    <td>66</td>
+                    <td>Neutral</td>
+                    <td>r/hellofresh</td>
+                    <td>22</td>
+                </tr>
+                <tr>
+                    <td><a href="https://reddit.com/r/mealkits/comments/1yb1t31/closest_meal_kit_to_hello_fresh/" target="_blank">Closest meal kit to Hello Fresh?</a></td>
+                    <td>HelloFresh</td>
+                    <td>59</td>
+                    <td>Negative</td>
+                    <td>r/mealkits</td>
+                    <td>17</td>
+                </tr>
+                <tr>
+                    <td><a href="https://reddit.com/r/hellofresh/comments/1yb1ogx/how_does_hf_compare_with_competitors/" target="_blank">How does HF compare with competitors?</a></td>
+                    <td>HelloFresh</td>
+                    <td>50</td>
+                    <td>Negative</td>
+                    <td>r/hellofresh</td>
+                    <td>13</td>
+                </tr>
+                <tr>
+                    <td><a href="https://reddit.com/r/mealkits/comments/1yaj56q/food_subscriptions/" target="_blank">Food subscriptions</a></td>
+                    <td>HelloFresh</td>
+                    <td>40</td>
+                    <td>Positive</td>
+                    <td>r/mealkits</td>
+                    <td>13</td>
+                </tr>
+                <tr>
+                    <td><a href="https://reddit.com/r/hellofresh/comments/1y9r0t3/delivery_issue/" target="_blank">Delivery Issue</a></td>
+                    <td>HelloFresh</td>
+                    <td>18</td>
+                    <td>Negative</td>
+                    <td>r/hellofresh</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <td><a href="https://reddit.com/r/hellofresh/comments/1ydy03v/first_week_back_to_hello_fresh/" target="_blank">First week back to hello fresh…</a></td>
+                    <td>HelloFresh</td>
+                    <td>15</td>
+                    <td>Positive</td>
+                    <td>r/hellofresh</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <td><a href="https://reddit.com/r/hellofresh/comments/1yem03b/rewards_discounts/" target="_blank">Rewards + Discounts</a></td>
+                    <td>HelloFresh</td>
+                    <td>9</td>
+                    <td>Positive</td>
+                    <td>r/hellofresh</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td><a href="https://reddit.com/r/hellofresh/comments/1ya2d9j/unexpected_subscription_cancellation_wiped_out_my/" target="_blank">Unexpected subscription cancellation wiped out my ...</a></td>
+                    <td>HelloFresh</td>
+                    <td>8</td>
+                    <td>Negative</td>
+                    <td>r/hellofresh</td>
+                    <td>1</td>
+                </tr>
+                <tr>
+                    <td><a href="https://reddit.com/r/hellofresh/comments/1ydlezg/hello_fresh_cancellation/" target="_blank">Hello Fresh cancellation</a></td>
+                    <td>HelloFresh</td>
+                    <td>6</td>
+                    <td>Negative</td>
+                    <td>r/hellofresh</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td><a href="https://reddit.com/r/hellofresh/comments/1ydexx2/hello_fresh_und_thermomix/" target="_blank">Hello Fresh und Thermomix</a></td>
+                    <td>HelloFresh</td>
+                    <td>2</td>
+                    <td>Positive</td>
+                    <td>r/hellofresh</td>
+                    <td>0</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="section">
+        <h2>Factor75 Deep Dive</h2>
+        <p><strong>Total Posts:</strong> 4 | <strong>Engagement Ranking:</strong> Score + 3×Comments</p>
+        
+        <h3>Top 3 Positive Posts</h3><p>No positive posts found for this period.</p>
+        <h3>Top 3 Negative Posts</h3>
+        <div class="post-card sentiment-negative">
+            <h4>#1: <a href="https://reddit.com/r/ReadyMeals/comments/1ycrkh6/factor_cult/" target="_blank">Factor cult</a></h4>
+            <p><strong>Engagement:</strong> 23 | <strong>Subreddit:</strong> r/ReadyMeals</p>
+            <p><strong>Why This Matters:</strong> This post from r/ReadyMeals expresses concerns about Factor75 with customers considering cancellation.</p>
+            <p><strong>Post Content:</strong> I didn’t realize I was joining a cult when I signed up for factor.   
+I got two boxes and ended up cancelling (meals were good enough, maybe I’m just picky but a lot of repeat meals on the menu, some things were very good while others were just okay)   
+And now they call me x2 everyday, email me every two days, and send me letters in the mail.   
+Ive blocked three factor numbers.   
+Beware before subscribing to factor, they’re like Scientologists. They never let you leave. </p>
+            <div>
+                <span class="metric">Score: 11</span>
+                <span class="metric">Comments: 4</span>
+                <span class="metric">Ratio: 0.87</span>
+            </div>
+        </div>
+        <div class="post-card sentiment-negative">
+            <h4>#2: <a href="https://reddit.com/r/ReadyMeals/comments/1ycwoxr/factor_chicken_very_raw_spoiler_if_you_dont_want/" target="_blank">Factor Chicken VERY Raw (Spoiler if you don’t want to see a pic of raw chicken)</a></h4>
+            <p><strong>Engagement:</strong> 21 | <strong>Subreddit:</strong> r/ReadyMeals</p>
+            <p><strong>Why This Matters:</strong> This post from r/ReadyMeals expresses concerns about Factor75 with customer dissatisfaction.</p>
+            <p><strong>Post Content:</strong> I’ve been eating Factor for about 6 months. One of my meals this week (Honey Butter Chicken) was almost completely uncooked! All I got from customer support was $13 back. I’m pretty timid so I just took the $13 but this seems a little ridiculous to me.
+</p>
+            <div>
+                <span class="metric">Score: 3</span>
+                <span class="metric">Comments: 6</span>
+                <span class="metric">Ratio: 0.64</span>
+            </div>
+        </div>
+        <div class="post-card sentiment-negative">
+            <h4>#3: <a href="https://reddit.com/r/factor75/comments/1yeia95/factor_referral_codes/" target="_blank">Factor referral codes</a></h4>
+            <p><strong>Engagement:</strong> 8 | <strong>Subreddit:</strong> r/factor75</p>
+            <p><strong>Why This Matters:</strong> This post from r/factor75 expresses concerns about Factor75 with customer dissatisfaction.</p>
+            <p><strong>Post Content:</strong> Post your personal referral links here in this thread only once (no duplicate posts). Duplicate posts will be removed.
+
+Referral codes are not allowed to be posted in the main feed.
+
+**This thread is NOT for free box codes. We have a separate thread for free box codes.**
+
+What is the difference between a referral code and a free box code?
+
+A referral code is a link that looks like this: \`[https://www.factor75.com/plans?c=\[REDACTED\]&discount\_comm\_id=\[REDACTED\]&plans\_ab=true&utm\_campaign=notification&utm\_medium=clipboard&utm\_source=freebies\`](https://www.factor75.com/plans?c=[REDACTE...</p>
+            <div>
+                <span class="metric">Score: 2</span>
+                <span class="metric">Comments: 2</span>
+                <span class="metric">Ratio: 1.00</span>
+            </div>
+        </div>
+        <h3>All Posts - Full View</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Brand</th>
+                    <th>Engagement</th>
+                    <th>Sentiment</th>
+                    <th>Subreddit</th>
+                    <th>Comments</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><a href="https://reddit.com/r/ReadyMeals/comments/1ycrkh6/factor_cult/" target="_blank">Factor cult</a></td>
+                    <td>Factor75</td>
+                    <td>23</td>
+                    <td>Negative</td>
+                    <td>r/ReadyMeals</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td><a href="https://reddit.com/r/ReadyMeals/comments/1ycwoxr/factor_chicken_very_raw_spoiler_if_you_dont_want/" target="_blank">Factor Chicken VERY Raw (Spoiler if you don’t want...</a></td>
+                    <td>Factor75</td>
+                    <td>21</td>
+                    <td>Negative</td>
+                    <td>r/ReadyMeals</td>
+                    <td>6</td>
+                </tr>
+                <tr>
+                    <td><a href="https://reddit.com/r/factor75/comments/1yeia95/factor_referral_codes/" target="_blank">Factor referral codes</a></td>
+                    <td>Factor75</td>
+                    <td>8</td>
+                    <td>Negative</td>
+                    <td>r/factor75</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td><a href="https://reddit.com/r/factor75/comments/1ycgbd6/redeeming_factor_rewards_points_as_a_factor/" target="_blank">Redeeming Factor Rewards points as a Factor+ subsc...</a></td>
+                    <td>Factor75</td>
+                    <td>2</td>
+                    <td>Negative</td>
+                    <td>r/factor75</td>
+                    <td>0</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="section">
+        <h2>Live Weekly Searches</h2>
+        <div class="live-links">
+            <h4>Direct Reddit Links (Brian's Data Sources)</h4>
+            <p><strong>HelloFresh:</strong> <a href="https://www.reddit.com/search/?q=hellofresh&type=posts&t=week" target="_blank">Search #1</a> <a href="https://www.reddit.com/search/?q=hello+fresh&type=posts&t=week" target="_blank">Search #2</a> <a href="https://www.reddit.com/r/hellofresh/search/?q=&type=posts&t=week&restrict_sr=1" target="_blank">Search #3</a> <a href="https://www.reddit.com/r/mealkits/search/?q=hellofresh&type=posts&t=week&restrict_sr=1" target="_blank">Search #4</a> </p>
+            <p><strong>Factor75:</strong> <a href="https://www.reddit.com/search/?q=factor75&type=posts&t=week" target="_blank">Search #1</a> <a href="https://www.reddit.com/search/?q=factor+75&type=posts&t=week" target="_blank">Search #2</a> <a href="https://www.reddit.com/search/?q=factor+meals&type=posts&t=week" target="_blank">Search #3</a> <a href="https://www.reddit.com/r/ReadyMeals/search/?q=factor&type=posts&t=week&restrict_sr=1" target="_blank">Search #4</a> <a href="https://www.reddit.com/r/mealkits/search/?q=factor&type=posts&t=week&restrict_sr=1" target="_blank">Search #5</a> </p>
+        </div>
+    </div>
+    <div class="section">
+        <h2>Data Files (Transparency)</h2>
+        <div class="data-files">
+            <h4>Raw Data Access</h4>
+            <p><strong>Raw Data:</strong> <code>reports/raw/raw_2026-12-07.json</code></p>
+            <p><strong>Filtered Data:</strong> <code>reports/raw/filtered_2026-12-07.json</code></p>
+            <p><strong>Metadata:</strong> <code>reports/raw/metadata_2026-12-07.json</code></p>
+            <p><em>Includes date range, brand counts, filters applied, and commit hash</em></p>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p><strong>Analysis Period:</strong> 2026-11-30 to 2026-12-06 • <strong>Generated (UTC):</strong> 2026-12-07 09:27:50 • <strong>Commit:</strong> 9443308</p>
+        <p>All Reddit links verified and lead to actual discussions • Data refreshed weekly • Built for Brian's competitive intelligence</p>
+    </div>
+</body>
+</html>
